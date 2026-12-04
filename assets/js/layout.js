@@ -15,8 +15,8 @@ document.addEventListener("DOMContentLoaded", function () {
       .map(function (item) {
         var active = item.href === fileName;
         return (
-          '<li class="nav-item"><a class="nav-link' +
-          (active ? " active" : "") +
+          '<li><a class="mast-link' +
+          (active ? " is-active" : "") +
           '"' +
           (active ? ' aria-current="page"' : "") +
           ' href="' +
@@ -26,30 +26,36 @@ document.addEventListener("DOMContentLoaded", function () {
           "</a></li>"
         );
       })
-      .join("\n");
+      .join("");
 
     headerHost.innerHTML =
-      '<nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top" aria-label="Main navigation">' +
-      '<div class="container">' +
-      '<a class="navbar-brand fw-semibold" href="index.html">H. M. A. Mohit Chowdhury</a>' +
-      '<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">' +
-      '<span class="navbar-toggler-icon"></span>' +
-      "</button>" +
-      '<div class="collapse navbar-collapse" id="mainNav">' +
-      '<ul class="navbar-nav ms-auto mb-2 mb-lg-0">' +
+      '<header class="mast">' +
+      '<div class="container mast-bar">' +
+      '<a class="mast-mark" href="index.html">Chowdhury</a>' +
+      '<button class="mast-toggle" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>' +
+      '<nav id="mainNav" aria-label="Main navigation"><ul class="mast-nav">' +
       navHtml +
-      "</ul>" +
+      "</ul></nav>" +
       "</div>" +
-      "</div>" +
-      "</nav>";
+      "</header>";
+
+    var toggle = headerHost.querySelector(".mast-toggle");
+    var nav = headerHost.querySelector("#mainNav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", function () {
+        var open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        toggle.textContent = open ? "Close" : "Menu";
+      });
+    }
   }
 
   if (footerHost) {
     footerHost.innerHTML =
-      '<footer class="py-4 border-top">' +
-      '<div class="container d-flex flex-column flex-md-row justify-content-between gap-2">' +
-      '<p class="mb-0 small">&copy; 2026 Chowdhury</p>' +
-      '<p class="mb-0 small text-body-secondary">Built with Ai</p>' +
+      '<footer class="colophon">' +
+      '<div class="container colophon-bar">' +
+      '<p>H. M. A. Mohit Chowdhury · Denton, Texas</p>' +
+      '<p>© 2026</p>' +
       "</div>" +
       "</footer>";
   }
