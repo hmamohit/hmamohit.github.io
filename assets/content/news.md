@@ -2,6 +2,7 @@
 
 ## News
 
+- **2026-12-01 10:00:** Our paper "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture" accepted in the Bioinformatics journal and now available in [Bioinformatics](https://doi.org/10.1093/bioinformatics/btag890).
 - **2026-04-20 21:40:** Today, I successfully defended my PhD dissertation proposal in Computer Science and Engineering department at the [University of North Texas](https://www.unt.edu/). My dissertation title: *Deep Learning Algorithms for Multiscale 3D Genome Organization Analysis*.
 - **2026-02-09 10:00:** Our preprint "HiCInterpolate: 4D Spatiotemporal Interpolation of Hi-C Data for Genome Architecture Analysis" is now available on [bioRxiv](https://doi.org/10.64898/2026.02.06.704438).
 - **2026-01-20 14:00:** Our paper "Robin: An Advanced Tool for Comparative Loop Caller Result Analysis Leveraging Large Language Models" has been published in [NAR Genomics and Bioinformatics](https://academic.oup.com/nargab/). Open access: [DOI](https://doi.org/10.1093/nargab/lqag009).

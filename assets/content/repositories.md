@@ -8,12 +8,12 @@
 ## Featured Repositories
 
 ### HiCInterpolate
-Deep learning framework for 4D spatiotemporal interpolation of Hi-C contact matrices, predicting intermediate genome architecture from sparse temporal observations.
+Given two time-point Hi-C contact matrices, predicts the intermediate maps. Leading PSNR, MS-SSIM, and HiCRep (Bioinformatics, 2026). Run: python inference.py --config config after docker pull oluwadarelab/hicinterpolate (see HowToRun.md).
 **Tag:** Time-Series, Interpolation, CV, Flow, Hi-C
 [Open Repository](https://github.com/OluwadareLab/HiCInterpolate)
 
 ### EmbedTAD
-Unsupervised TAD detection framework integrating graph embedding (NetMF) and density-based clustering (HDBSCAN) for high-resolution Hi-C data.
+Takes a Hi-C contact matrix and writes TAD boundaries. Highest statistical scores among 7 callers across 5 noise levels (Communications Biology, 2026). Run: python3 embedtad.py --input input_matrix.txt --output output --resolution 10000 --worker GPU --normalization True
 **Tag:** Graph, Embedding, Clustering, Hi-C, TAD
 [Open Repository](https://github.com/OluwadareLab/EmbedTAD)
 

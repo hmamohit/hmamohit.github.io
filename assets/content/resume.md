@@ -1,5 +1,9 @@
 # Resume
 
+## Summary
+
+ML researcher building PyTorch models for computer vision and spatiotemporal data. Production work in Python, Docker, and AWS. Seeking machine learning engineer, applied scientist, or research scientist roles.
+
 ## Download
 
 - [Download CV (PDF)](assets/pdf/cv_chowdhury.pdf)
@@ -8,7 +12,7 @@
 ## General Information
 
 - **Full Name:** H. M. A. Mohit Chowdhury
-- **Title:** Ph.D. Candidate & Graduate Research Assistant
+- **Title:** ML Researcher | Ph.D. Candidate, UNT (May 2027)
 - **Department:** Computer Science and Engineering
 - **Institution:** University of North Texas (UNT)
 - **Lab:** CompBio-AI Lab

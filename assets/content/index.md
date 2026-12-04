@@ -1,6 +1,6 @@
 # H. M. A. Mohit Chowdhury
 
-Ph.D. Candidate in Computer Science and Engineering and Graduate Research Assistant at the University of North Texas.
+ML researcher, Ph.D. candidate at UNT (May 2027). I build PyTorch systems for computer vision and time-series data. The same work ships in Docker and AWS.
 
 ## Profile Image
 
