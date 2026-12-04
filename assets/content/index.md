@@ -1,4 +1,4 @@
-# H. M. A. Mohit Chowdhury
+# Ai x Bio | CS | Ph.D.
 
 ML researcher, Ph.D. candidate at UNT (May 2027). I build PyTorch systems for computer vision and time-series data. The same work ships in Docker and AWS.
 
@@ -44,7 +44,7 @@ F296, UNT Discovery Park
 
 ## Selected Publications
 
-1. [@Chowdhury2026.02.06.704438]
+1. [@10.1093/bioinformatics/btag890]
 2. [@Chowdhury2025]
 3. [@10.1093/nargab/lqag009]
 4. [@10.1093/bioinformatics/btaf030]
